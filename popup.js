@@ -3,7 +3,7 @@ const status = document.getElementById("status");
 
 function setUI(enabled) {
   toggle.checked = enabled;
-  status.textContent = enabled ? "● FOCUS MODE ACTIVE" : "○ FOCUS MODE OFF";
+  status.textContent = enabled ? "● ATIVO" : "○ OFF";
   status.className = "status " + (enabled ? "on" : "off");
 }
 
